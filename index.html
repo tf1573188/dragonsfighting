@@ -570,6 +570,7 @@
     fight9:  "https://dragonsfighting.gumroad.com/l/dofca",
     fight10: "https://dragonsfighting.gumroad.com/l/bvqtvy",
     fight11: "https://dragonsfighting.gumroad.com/l/pnoynv",
+    fight12: "https://dragonsfighting.gumroad.com/l/ytuuym",
     kofi:    "https://ko-fi.com/dragonsfighting",
     instagram: "https://www.instagram.com/dragonsfighting123/",
     tiktok:    "https://www.tiktok.com/@dragonsfighting"
@@ -583,7 +584,8 @@
   const FLAG_CC = {
     'Singapore':'sg','Kazakhstan':'kz','Japan':'jp','Thailand':'th','South Korea':'kr',
     'China':'cn','Hong Kong':'hk','Taiwan':'tw','Malaysia':'my','USA':'us','Vietnam':'vn',
-    'Philippines':'ph','Mongolia':'mn','Indonesia':'id','Cambodia':'kh','Myanmar':'mm','Canada':'ca','Bhutan':'bt','Nepal':'np','Iran':'ir','Australia':'au'
+    'Philippines':'ph','Mongolia':'mn','Indonesia':'id','Cambodia':'kh','Myanmar':'mm','Canada':'ca','Bhutan':'bt','Nepal':'np','Iran':'ir','Australia':'au','Kyrgyzstan':'kg','Turkmenistan':'tm',
+    'India':'in','Laos':'la','New Zealand':'nz','North Korea':'kp','Russia':'ru','Turkey':'tr','Georgia':'ge','Tajikistan':'tj','Uzbekistan':'uz','Israel':'il'
   };
   function flagHTML(nat){
     const cc = FLAG_CC[nat];
@@ -617,7 +619,7 @@
           <div class="wordmark">DRAGONS</div>
           <div class="underbar"><span class="ln"></span><span class="tag">Pan-Asian Fighting Circuit</span><span class="ln r"></span></div>
         </div>
-        <p class="sub">82 fighters. 34 nations. One circuit. A fictional world built one bout at a time.</p>
+        <p class="sub">${FIGHTERS.length} fighters. ${new Set(FIGHTERS.map(x=>x.nationality)).size} nations. One circuit. A fictional world built one bout at a time.</p>
         <div class="hero-cta">
           <button class="btn btn-gold" onclick="go('roster')">Meet the Roster</button>
           <button class="btn btn-ghost" onclick="go('shop')">Watch the Fights</button>
@@ -636,54 +638,82 @@
         <p>The circuit's latest bout. Watch it now on Gumroad.</p></div>
         <div class="featured-fight">
           <div class="ff-fighters">
-          <div class="ff-fighter" onclick="go('fighter/amanda-lee')">
+          <div class="ff-fighter" onclick="go('fighter/aruuke-jeenbekova')">
             <div class="ff-img">
-              <img src="images/amanda-lee.png" alt="Amanda Lee" loading="lazy" onerror="this.style.display='none'">
+              <img src="images/aruuke-jeenbekova.png" alt="Aruuke Jeenbekova" loading="lazy" onerror="this.style.display='none'">
             </div>
-            <div class="ff-fighter-accent" style="background:#d83a2e"></div>
+            <div class="ff-fighter-accent" style="background:#3f728c"></div>
             <div class="ff-info">
-              <div class="ff-name">Amanda Lee</div>
-              <div class="ff-alias">"Dollhouse"</div>
-              <div class="ff-nation">🇸🇬 Singapore · Boxing</div>
+              <div class="ff-name">Aruuke Jeenbekova</div>
+              <div class="ff-alias">"Wildfire"</div>
+              <div class="ff-nation">🇰🇬 Kyrgyzstan · Kyrgyz Kuresh</div>
             </div>
           </div>
           <div class="ff-vs">
             <span class="ff-vs-glyph">対</span>
-            <span class="ff-vs-label">Fight 11 · DRAGONS</span>
+            <span class="ff-vs-label">Fight 12 · DRAGONS</span>
           </div>
-          <div class="ff-fighter" onclick="go('fighter/mei-lin-kuo')">
+          <div class="ff-fighter" onclick="go('fighter/aygul-bayramova')">
             <div class="ff-img">
-              <img src="images/mei-lin-kuo.png" alt="Mei-Lin Kuo" loading="lazy" onerror="this.style.display='none'">
+              <img src="images/aygul-bayramova.png" alt="Aygül Bayramova" loading="lazy" onerror="this.style.display='none'">
             </div>
-            <div class="ff-fighter-accent" style="background:#6b4ad8"></div>
+            <div class="ff-fighter-accent" style="background:#a54a68"></div>
             <div class="ff-info">
-              <div class="ff-name">Mei-Lin Kuo</div>
-              <div class="ff-alias">"Formosa Storm"</div>
-              <div class="ff-nation">🇹🇼 Taiwan · Shuai Jiao</div>
+              <div class="ff-name">Aygül Bayramova</div>
+              <div class="ff-alias">"Moon Rose"</div>
+              <div class="ff-nation">🇹🇲 Turkmenistan · Göreş</div>
             </div>
           </div>
           <div class="ff-cta">
-            <a class="btn btn-gold" href="${SHOP.fight11}" target="_blank" rel="noopener">Watch Fight 11 ↗</a>
-            <button class="btn btn-ghost" onclick="go('vault')">The Vault</button>
+            <a class="btn btn-gold" href="${SHOP.fight12}" target="_blank" rel="noopener">Watch Fight 12 ↗</a>
+            <button class="btn btn-ghost" onclick="go('venue/the-ring')">The Ring</button>
           </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- ===== DRA13 TEASER (Coming Up) — move to Featured at DRA13 launch ===== -->
     <section style="border-top:1px solid var(--line)">
       <div class="wrap">
         <div class="sec-head"><div><span class="eyebrow">Fight Week</span><h2>Coming Up</h2></div>
-        <p>The next bout — details drop soon.</p></div>
+        <p>Next on the card. Mongolia's Bökh against Korean Muay Thai.</p></div>
         <div class="featured-fight">
-          <div class="ff-coming-soon">
-            <div class="ff-coming-soon-glyph">龍</div>
-            <div class="ff-coming-soon-text">Next Fight · DRAGONS</div>
-            <div class="ff-coming-soon-sub">Matchup to be announced.</div>
+          <div class="ff-fighters">
+          <div class="ff-fighter" onclick="go('fighter/tuyaa-petrova')">
+            <div class="ff-img">
+              <img src="images/tuyaa-petrova.png" alt="Tuyaa Petrova" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <div class="ff-fighter-accent" style="background:#2abf1c"></div>
+            <div class="ff-info">
+              <div class="ff-name">Tuyaa Petrova</div>
+              <div class="ff-alias">"The Wild Ass"</div>
+              <div class="ff-nation">🇲🇳 Mongolia · Bökh</div>
+            </div>
+          </div>
+          <div class="ff-vs">
+            <span class="ff-vs-glyph">対</span>
+            <span class="ff-vs-label">Fight 13 · DRAGONS</span>
+          </div>
+          <div class="ff-fighter" onclick="go('fighter/ara-vandenberg')">
+            <div class="ff-img">
+              <img src="images/ara-vandenberg.png" alt="Ara Vandenberg" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <div class="ff-fighter-accent" style="background:#1fb6c9"></div>
+            <div class="ff-info">
+              <div class="ff-name">Ara Vandenberg</div>
+              <div class="ff-alias">"Ghost"</div>
+              <div class="ff-nation">🇰🇷 South Korea · Muay Thai</div>
+            </div>
+          </div>
+          <div class="ff-cta">
+            <span class="ff-coming-soon-text">Fight Week · The Site</span>
+          </div>
           </div>
         </div>
       </div>
     </section>
+    <!-- ===== END DRA13 TEASER ===== -->
 
     <section style="border-top:1px solid var(--line)">
       <div class="wrap">
@@ -1046,29 +1076,31 @@
     {
       id: 'the-ring',
       name: 'The Ring',
-      subtitle: 'Bangkok · Bali · Recurring Venue',
-      type: 'Muay Thai · Kickboxing · MMA',
+      subtitle: 'Bangkok · Seoul · Bali · Kaohsiung · The Old Theatre · Recurring Venue',
+      type: 'Muay Thai · Kickboxing · Boxing · MMA · Pro Wrestling',
       color: '#c86b2e',
       thumb: 'images/venue-ring.png',
-      description: 'A traditional Lumpinee-style ring in an unairconditioned hall in the outer districts of Bangkok. The canvas is old. The lights are bright. The crowd is close enough to hear the fighters breathe. The Ring is where the circuit started — it rewards technical strikers, punishes sloppiness, and has a knack for producing finishes in the third round. The Ring is a type, not a single room — Bangkok\'s Lumpinee-style hall is its rawest form, but the same fight-first format has also appeared as The Basement, a dark-wood-and-gold private club in Seoul, and in Bali as a thatched-roof ring open to the forest, flowers left on its wooden steps and the monsoon drumming on the roof.',
+      description: 'A traditional Lumpinee-style ring in an unairconditioned hall in the outer districts of Bangkok. The canvas is old. The lights are bright. The crowd is close enough to hear the fighters breathe. The Ring is where the circuit started — it rewards technical strikers, punishes sloppiness, and has a knack for producing finishes in the third round. The Ring is a type, not a single room — Bangkok\'s Lumpinee-style hall is its rawest form, but the same fight-first format has also appeared as The Basement, a dark-wood-and-gold private club in Seoul, and in Bali as a thatched-roof ring open to the forest, flowers left on its wooden steps and the monsoon drumming on the roof. In Kaohsiung it was squeezed into a small square in the middle of a working night market, steam from the stalls and paper lanterns hanging low over the ropes, the crowd packed three deep and nobody closing for the fight. Most recently it took over a shuttered variety theatre in a steppe town for one night: the ring on the bare stalls floor behind a steel barricade, peeling gilt boxes on one side, a blazing rig hung from iron trusses where half the ceiling has fallen away, and the entrance ramp running down from the old stage.',
       atmosphere: 'Loud, humid, partisan. The regulars know every fighter by name.',
       fights: [
         { label: 'DRAGONS 1: Pei Yee Lim vs. Cheryl Ong', url: SHOP.fight1 },
         { label: 'DRAGONS 2: Ying Ying Li vs. Jia Park', url: SHOP.fight2 },
         { label: 'DRAGONS 3: Jhut Chirathivat vs. Kanyarat Srisuk', url: SHOP.fight3 },
         { label: 'DRAGONS 7: Sua Kang vs. Rin Takahashi', url: SHOP.fight7 },
-        { label: 'DRAGONS 8: Dewi Sukarno vs. Sora Kim', url: SHOP.fight8 }
+        { label: 'DRAGONS 8: Dewi Sukarno vs. Sora Kim', url: SHOP.fight8 },
+        { label: 'DRAGONS 11: Amanda Lee vs. Mei-Lin Kuo', url: SHOP.fight11 },
+        { label: 'DRAGONS 12: Aruuke Jeenbekova vs. Aygül Bayramova', url: SHOP.fight12 }
       ]
     },
     {
-      id: 'the-warehouse',
-      name: 'The Warehouse',
-      subtitle: 'Location Classified',
+      id: 'the-warehouse', // id kept from the old name so existing links still work
+      name: 'The Site',
+      subtitle: 'Location Classified · Somebody\'s Ground',
       type: 'All Disciplines',
       color: '#3a6bc8',
       thumb: 'images/venue-warehouse.png',
-      description: 'A decommissioned industrial facility somewhere in Southeast Asia — the circuit does not publish the address. A cage sits in the centre of the floor. The ceiling is forty feet high. The acoustics are brutal. Fighters say the darkness at the edges of the venue changes how they fight — there is no crowd to play to, only the cage and whoever is across from it.',
-      atmosphere: 'Silent until a finish. Then it is very loud.',
+      description: 'The Site is not one building. It is any real place never built for fighting, claimed as territory by whoever holds it. There is no ring, no ropes and no cage, just the floor of whatever building it is, and the knowledge that it belongs to someone. The first Site was a decommissioned warehouse somewhere in Southeast Asia: bare concrete, pendant lights, an address the circuit never published.',
+      atmosphere: 'No ring. No ropes. Somebody\'s ground.',
       fights: [
         { label: 'DRAGONS 4: Ainur Nazar vs. Emi Sato-Wright', url: SHOP.fight4 }
       ]
@@ -1086,19 +1118,6 @@
         { label: 'DRAGONS 5: Saki Mori vs. Celeste De Souza', url: SHOP.fight5 },
         { label: 'DRAGONS 9: Talia Faleolo vs. Amihan Reyes', url: SHOP.fight9 },
         { label: 'DRAGONS 10: Ayaka Fujimoto vs. Daeun Choi', url: SHOP.fight10 }
-      ]
-    },
-    {
-      id: 'the-night-market',
-      name: 'The Night Market',
-      subtitle: 'Kaohsiung · Taiwan',
-      type: 'Boxing · Street Fight',
-      color: '#8e44ad',
-      thumb: 'images/venue-night-market.png',
-      description: 'A boxing ring squeezed into a small square in the middle of a working Kaohsiung night market. Steam from the stalls, bulbs and paper lanterns hanging low over the ropes, and a crowd packed three deep in the dark. The food stalls stay open on one side, the game booths glow on another, and a stained concrete wall closes off the last. Nobody closed for the fight.',
-      atmosphere: 'Hot, loud, and close enough to smell the stalls.',
-      fights: [
-        { label: 'DRAGONS 11: Amanda Lee vs. Mei-Lin Kuo', url: SHOP.fight11 }
       ]
     },
     {
@@ -1625,6 +1644,8 @@
     { winner:"amihan-reyes", loser:"talia-faleolo", method:"KO", date:"2026-10-21", event:"DRAGONS 9", video:"talia-vs-amihan", shopUrl: SHOP.fight9, released:true },
     { winner:"ayaka-fujimoto", loser:"daeun-choi", method:"KO", date:"2026-11-01", event:"DRAGONS 10", video:"ayaka-vs-daeun", shopUrl: SHOP.fight10, released:true }, // ⚠ CONFIRM DATE before deploying: 2026-11-01 or 2026-11-08
     { winner:"amanda-lee", loser:"mei-lin-kuo", method:"KO", date:"2026-12-06", event:"DRAGONS 11", video:"amanda-vs-meilin", shopUrl: SHOP.fight11, released:true },
+    // DRAGONS 12: Aruuke credited with the win (Ian 2026-12-21).
+    { winner:"aruuke-jeenbekova", loser:"aygul-bayramova", method:"Pinfall", date:"2026-12-20", event:"DRAGONS 12", video:"aruuke-vs-aygul", shopUrl: SHOP.fight12, released:true }, // ⚠ CONFIRM DATE before deploying
   ];
   // Only released fights count toward records and appear on the Spoilers page.
   // Flip released:true when a fight goes live.
@@ -1775,7 +1796,7 @@
       <span class="eyebrow">Enter the Dragon</span>
       <h2 style="font-size:clamp(34px,6vw,64px);margin:10px 0 24px">DRAGONS</h2>
       <div class="prose">
-        <p>A fictional pan-Asian female fighting circuit. 82 original fighters across 34 nations — each with a discipline, a record, and a reason to fight.</p>
+        <p>A fictional pan-Asian female fighting circuit. ${FIGHTERS.length} original fighters across ${new Set(FIGHTERS.map(x=>x.nationality)).size} nations — each with a discipline, a record, and a reason to fight.</p>
         <p>Every bout is AI-generated. Every result is canon. The circuit grows fight by fight.</p>
       </div>
       <div style="margin:40px 0 32px">
