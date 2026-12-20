@@ -3094,6 +3094,60 @@ const FIGHTERS = [
       "\"I don't need your best punch. I need you to take one step forward.\""
     ],
     "stats": { "age": "21", "height": "168 cm (5'6\")", "weight": "53 kg (117 lb)", "reach": "168 cm (66 in)", "stance": "Southpaw", "debut": "2026" }
+  },
+  {
+    "id": "harin-kwon",
+    "name": "Harin Kwon",
+    "alias": "Center Mass",
+    "nationality": "South Korea",
+    "flag": "🇰🇷",
+    "hometown": "Suwon",
+    "baseStyle": "Taekwondo",
+    "ruleset": "Kickboxing",
+    "division": "Strawweight",
+    "color": "#1fb6c9",
+    "record": { "w": 0, "l": 0, "ko": 0 },
+    "image": "harin-kwon.png",
+    "gallery": ["harin-kwon-1.png","harin-kwon-2.png","harin-kwon-3.png","harin-kwon-4.png","harin-kwon-5.png"],
+    "bio": {
+      "origin": "Harin spent six years as a trainee at a mid-sized Seoul agency, from thirteen to nineteen, the girl the staff quietly called the future center. She came to the practice rooms from a performance Taekwondo team in Suwon, the kind that tours school festivals breaking boards to music, and the agency signed her for the kicks and kept her for the face: she was the lineup's designated visual, and her leaked trainee photos still circulate on fan accounts under the line 'the best visual they never debuted'. When the final debut lineup came down to one place, it came down to her and Kotone Saeki. Then something happened in practice room B the night before the last evaluation. Within the week the agency released them both, scrapped the lineup, and put out a statement that said nothing at all.",
+      "style": "Performance Taekwondo built for an audience: high, snapping kicks from an upright stance, each one landing on the count like choreography. The high kicks are the show; the body kick is the point. She raises an opponent's guard with the first and buries the second in the middle of them, which is where the Center Mass name came from, a gym joke about the position she was promised. She learned to fight late and it shows in her hands, which are honest at best.",
+      "personal": "Still bows ninety degrees to anyone older, still wakes at five because the practice room used to open at six, and still finds the camera without looking for it. Has been told she is beautiful so often that she hears it as a verdict rather than a compliment, and fights partly to be described as something else. Polite to the point of armour in public. In private, by every account, she has never once said Kotone's name without a pause in front of it. Keeps her old trainee ID card in her gym bag and has never explained why.",
+      "rival": "Kotone Saeki: the rival for the last debut spot, the other half of the practice-room rumour, and the only other person who knows what actually happened that night. Both have since lost to Sua Kang, and Sua has never let either of them forget it.",
+      "goal": "Fights to finally stand in the center of a stage, and to make sure that when people say her name, the face and the rumour both come second."
+    },
+    "quotes": [
+      "\"센터는 내 자리였어.\" (The center was mine.)",
+      "\"They trained me to smile through anything. You'll see.\""
+    ],
+    "stats": { "age": "21", "height": "167 cm (5'6\")", "weight": "52 kg (115 lb)", "reach": "167 cm (66 in)", "stance": "Orthodox", "debut": "2026" }
+  },
+  {
+    "id": "kotone-saeki",
+    "name": "Kotone Saeki",
+    "alias": "Ginga",
+    "nationality": "Japan",
+    "flag": "🇯🇵",
+    "hometown": "Fukuoka",
+    "baseStyle": "Kickboxing",
+    "ruleset": "Kickboxing",
+    "division": "Strawweight",
+    "color": "#c0263a",
+    "record": { "w": 0, "l": 0, "ko": 0 },
+    "image": "kotone-saeki.png",
+    "gallery": ["kotone-saeki-1.png","kotone-saeki-2.png","kotone-saeki-3.png","kotone-saeki-4.png","kotone-saeki-5.png"],
+    "bio": {
+      "origin": "Kotone did classical ballet in Fukuoka from the age of four, until a dance-cover video she filmed at fourteen got more views than any recital she had ever danced. She left for Seoul at fifteen with a dance school's recommendation letter and no Korean, one of the foreign trainees the agency signed so its lineup would travel well. She learned the language in a year and the choreography faster than anyone in her intake, and spent four years being told she was the best dancer in the building and the easiest one to cut. The night before the final evaluation, she and Harin Kwon were the last two in practice room B. By morning there was a broken mirror, a cut across Kotone's palm, and two stories that have never matched. The agency released them both within the week. She walked into a kickboxing gym in Sinchon a month later because the footwork drills were the only thing that still felt like rehearsal.",
+      "style": "A kickboxer built on a ballerina's feet. She fights up on the balls of her feet, never stands still and never moves in a straight line: quick side steps, tight turns out of range, sudden changes of angle and feints timed to a beat only she can hear, then fast hands thrown from wherever she has just landed. Ten years of ballet gave her balance most strikers never find and a long, straight-legged kick she saves for when it counts. She kicks less than her opponents expect and punches more. Her guard is the weakest thing about her; her footwork is the strongest. Ginga means galaxy, the name of the stage show she was rehearsing for when it all ended.",
+      "personal": "Cheerful, quick and impossible to read: the trainee who kept the whole dorm laughing and told nobody anything. Still warms up at a ballet barre she bolted to her apartment wall, every morning, in the same order her first teacher taught her. Speaks Korean with a Busan lilt she picked up from a roommate and refuses to fix. Still sings alone at a coin karaoke booth on Sunday nights, always the same song: the debut single that was never released.",
+      "rival": "Harin Kwon. Four years in the same building, one place between them, one night neither describes the same way. Both have since lost to Sua Kang, which is the only thing they currently agree on.",
+      "goal": "Fights because a stage was taken from her once, and the circuit is the one place where nobody else decides the lineup."
+    },
+    "quotes": [
+      "\"踊りを奪われたから、戦いで踊る。\" (They took the dancing from me, so I dance in the fight.)",
+      "\"Ask Harin what happened in practice room B. Then ask me.\""
+    ],
+    "stats": { "age": "20", "height": "163 cm (5'4\")", "weight": "51 kg (112 lb)", "reach": "163 cm (64 in)", "stance": "Switch", "debut": "2026" }
   }
 ];
 
